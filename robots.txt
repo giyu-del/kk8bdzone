@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kk8bdzone.com/sitemap.xml
