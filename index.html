@@ -75,7 +75,27 @@ header .nav-actions .btn-lime{background:#D4FF00;color:#0047FF;box-shadow:none}
 .lang-toggle{box-sizing:border-box;height:30px}
 .lang-toggle button{box-sizing:border-box;height:100%;min-height:0;padding:0 14px}
 @media(min-width:641px){header .nav-actions .btn-outline,header .nav-actions .btn-lime{padding:0 18px;font-size:14px}.nav{padding:13px 0}}
-@media(max-width:640px){header .nav-actions .btn-outline,header .nav-actions .btn-lime{padding:0 11px;font-size:13.5px}.nav{padding:10px 0}#menuBtn{display:none}}</style>
+@media(max-width:640px){header .nav-actions .btn-outline,header .nav-actions .btn-lime{padding:0 11px;font-size:13.5px}.nav{padding:10px 0}#menuBtn{display:none}}
+.flag-btn{padding:0;cursor:pointer;appearance:none}
+.region-sheet[hidden]{display:none}
+.region-sheet{position:fixed;inset:0;z-index:120}
+.region-overlay{position:absolute;inset:0;background:rgba(5,20,80,.45)}
+.region-card{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:24px 24px 0 0;padding:10px 24px calc(28px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 40px rgba(5,20,80,.25);max-height:82vh;overflow:auto}
+.region-handle{display:block;width:56px;height:5px;border-radius:3px;background:#d7dce6;margin:2px auto 14px}
+.region-card h2{margin:0;font-family:"Poppins",sans-serif;font-size:24px;font-weight:700;color:#0B4BD6}
+.region-sub{margin:6px 0 18px;font-size:17px;color:#55617a}
+.region-note{margin:0 0 14px;font-size:15px;color:#b3261e;background:#fdecea;border-radius:10px;padding:10px 12px}
+.region-note[hidden]{display:none}
+.region-row{display:flex;align-items:center;gap:18px;padding:18px 0;border-top:1px solid #e6ebf5}
+.region-row:first-of-type{border-top:0}
+.region-flag{flex:none;width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid #0B4BD6}
+.region-flag svg{display:block;width:100%;height:100%}
+.region-info b{display:block;font-family:"Poppins",sans-serif;font-size:20px;font-weight:700;color:#0B4BD6}
+.region-langs{margin-top:6px;font-size:17px;color:#55617a}
+.region-lang{border:0;background:none;padding:0;font:inherit;color:#55617a;cursor:pointer}
+.region-lang.on{color:#0B4BD6;font-weight:700;text-decoration:underline}
+.region-langs .sep{margin:0 10px;color:#b9c2d4}
+@media(min-width:641px){.region-card{left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-50%);width:min(520px,calc(100vw - 32px));border-radius:24px;padding:22px 28px 28px}}</style>
 <style>.chat-bubble{cursor:pointer;font-family:inherit}.chat-panel{position:fixed;right:16px;bottom:162px;z-index:96;width:min(340px,calc(100vw - 32px));background:#fff;border:1px solid #d5dbe7;border-radius:16px;box-shadow:0 18px 44px rgba(5,20,80,.28);padding:18px;color:#111;text-align:left}.chat-panel[hidden]{display:none}.chat-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.chat-panel-head strong{font-size:16px;line-height:1.4;color:#0a2a6b}.chat-panel-close{flex:none;width:30px;height:30px;border:none;border-radius:50%;background:#eef3ff;color:#0a2a6b;font-size:19px;line-height:1;cursor:pointer}.chat-panel p{font-size:14px;line-height:1.65;color:#55617a;margin:10px 0 14px}.chat-panel-btn{display:block;text-align:center;background:#0b4bd6;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:10px;padding:12px 14px}@media(max-width:900px){.chat-panel{bottom:170px}}.hg-search input{flex:1;min-width:0;border:none;background:transparent;outline:none;font:inherit;color:#111;padding:0}.hg-search button{flex:none;display:grid;place-items:center;background:none;border:none;padding:0;cursor:pointer;color:#9aa3b2}.hg-noresult{margin:14px 0 0;font-size:14.5px;font-weight:600;color:#55617a}.hg-noresult[hidden]{display:none}.checkin-panel{position:fixed;left:16px;bottom:calc(84px+max(env(safe-area-inset-bottom,0px),8px));z-index:96;width:min(360px,calc(100vw - 32px));background:#fff;border:1px solid #d5dbe7;border-radius:16px;box-shadow:0 18px 44px rgba(5,20,80,.28);padding:18px;color:#111;text-align:left}.checkin-panel[hidden]{display:none}.checkin-panel p{font-size:14px;line-height:1.65;color:#55617a;margin:10px 0 12px}.checkin-days{list-style:none;margin:0 0 14px;padding:0}.checkin-days li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-top:1px solid #e6ebf5;font-size:14.5px;color:#33415e}.checkin-days strong{color:#0a2a6b;font-family:"Poppins",sans-serif;white-space:nowrap}@media(max-width:560px){.checkin-panel{left:12px}}</style>
 <style>header .logo-img{transform-origin:center center;animation:kk8LogoPulse 4.4s ease-in-out infinite}header .logo-shine{position:relative;display:block;line-height:0;overflow:hidden}header .logo-shine::after{content:"";position:absolute;top:-30%;bottom:-30%;left:0;width:55%;z-index:2;background:linear-gradient(105deg,rgba(140,190,255,0) 0%,rgba(140,190,255,.38) 30%,rgba(255,255,255,.96) 50%,rgba(140,190,255,.38) 70%,rgba(140,190,255,0) 100%);transform:translateX(-240%) skewX(-18deg);animation:kk8LogoShine 4.4s ease-in-out infinite;pointer-events:none;will-change:transform}header .logo-shine img{animation:kk8LogoGlow 4.4s ease-in-out infinite;will-change:filter}@keyframes kk8LogoPulse{0%,100%{transform:scale(1)}6%{transform:scale(1.03)}13%,100%{transform:scale(1)}}@keyframes kk8LogoShine{0%{transform:translateX(-240%) skewX(-18deg)}42%{transform:translateX(460%) skewX(-18deg)}100%{transform:translateX(460%) skewX(-18deg)}}@keyframes kk8LogoGlow{0%,100%{filter:brightness(1)}21%{filter:brightness(1.16)}42%,100%{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){header .logo-img,header .logo-shine::after,header .logo-shine img{animation:none}}</style>
 <style>.slots-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}.slot-tile{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--blue-line);border-radius:var(--radius);padding:22px 20px;text-decoration:none;box-shadow:var(--shadow);transition:border-color .2s,transform .2s}.slot-tile:hover{border-color:var(--blue);transform:translateY(-2px)}.slot-tile-name{font-family:"Poppins",sans-serif;font-weight:700;font-size:19px;color:var(--blue-dark);line-height:1.25}.slot-tile-sub{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-family:"Poppins",sans-serif}.slot-tile-play{margin-top:10px;font-family:"Poppins",sans-serif;font-weight:700;font-size:15px;color:var(--blue)}@media(max-width:900px){.slots-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:420px){.slots-grid{grid-template-columns:repeat(2,1fr);gap:12px}.slot-tile{padding:18px 14px}.slot-tile-name{font-size:16.5px}}</style>
@@ -99,11 +119,7 @@ header .nav-actions .btn-lime{background:#D4FF00;color:#0047FF;box-shadow:none}
       <a class="btn-outline" href="https://kk8bdt.com/bd/login" target="_blank" rel="noopener nofollow sponsored" data-i18n="login">লগ ইন</a>
       <a class="btn-lime" href="https://kk8bdt.com/bd/register" target="_blank" rel="noopener nofollow sponsored" data-i18n="register">রেজিস্টার</a>
     </div>
-    <span class="flagdot" aria-hidden="true"><i></i></span>
-    <div class="lang-toggle" role="group" aria-label="Language / ভাষা">
-      <button type="button" id="langBn" class="on">BN</button>
-      <button type="button" id="langEn">EN</button>
-    </div>
+    <button type="button" class="flagdot flag-btn" id="regionBtn" aria-label="Region and Language" aria-haspopup="dialog"><i></i></button>
   </div>
   <div class="wrap mobile-menu" id="mobileMenu">
     <a href="#top" data-i18n="nav_home">হোম</a>
@@ -891,6 +907,37 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeProof()
   <a class="play" href="https://kk8bdt.com/bd" target="_blank" rel="noopener nofollow sponsored" data-i18n="sb_play">এখনই খেলুন</a>
 </div>
 
+<div class="region-sheet" id="regionSheet" hidden role="dialog" aria-modal="true" aria-labelledby="regionTitle">
+  <div class="region-overlay" id="regionOverlay"></div>
+  <div class="region-card">
+    <span class="region-handle" aria-hidden="true"></span>
+    <h2 id="regionTitle">Region and Language</h2>
+    <p class="region-sub">Please choose a language to use</p>
+    <p class="region-note" id="regionNote" hidden>This page is available in English and বাংলা only.</p>
+    <div class="region-row">
+      <span class="region-flag" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#fff"/><g fill="#cc0001"><rect y="0" width="64" height="4.6"/><rect y="9.1" width="64" height="4.6"/><rect y="18.3" width="64" height="4.6"/><rect y="27.4" width="64" height="4.6"/><rect y="36.6" width="64" height="4.6"/><rect y="45.7" width="64" height="4.6"/><rect y="54.9" width="64" height="4.6"/></g><rect width="32" height="32" fill="#010066"/><circle cx="17" cy="16" r="9" fill="#ffcc00"/><circle cx="20" cy="16" r="7.5" fill="#010066"/></svg></span>
+      <div class="region-info">
+        <b>Malaysia</b>
+        <div class="region-langs"><button type="button" class="region-lang" data-lang="en">English</button><span class="sep">|</span><button type="button" class="region-lang" data-lang="zh">简体中文</button><span class="sep">|</span><button type="button" class="region-lang" data-lang="ms">Malay</button></div>
+      </div>
+    </div>
+    <div class="region-row">
+      <span class="region-flag" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="32" fill="#ef3340"/><rect y="32" width="64" height="32" fill="#fff"/><circle cx="16" cy="16" r="9" fill="#fff"/><circle cx="18.5" cy="16" r="7.5" fill="#ef3340"/></svg></span>
+      <div class="region-info">
+        <b>Singapore</b>
+        <div class="region-langs"><button type="button" class="region-lang" data-lang="en">English</button><span class="sep">|</span><button type="button" class="region-lang" data-lang="zh">简体中文</button><span class="sep">|</span><button type="button" class="region-lang" data-lang="ms">Malay</button></div>
+      </div>
+    </div>
+    <div class="region-row">
+      <span class="region-flag" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#006a4e"/><circle cx="30" cy="32" r="18" fill="#f42a41"/></svg></span>
+      <div class="region-info">
+        <b>Bangladesh</b>
+        <div class="region-langs"><button type="button" class="region-lang" data-lang="en">English</button><span class="sep">|</span><button type="button" class="region-lang" data-lang="bn">বাংলা</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>var I18N_EN={
 slots_h2:"Slot Providers — <span class='accent'>All 8</span>",slots_lead:"All slot providers in one place — tap a provider to open that provider's slot lobby directly on kk8bdt.com.",slots_play:"Play",slots_back:"← Back to Home",
 ls_bpl_h:"BPL 2026-27 — Cancelled",
@@ -966,9 +1013,8 @@ function setLang(lang){
   document.body.classList.toggle('lang-en',lang==='en');document.body.classList.toggle('lang-bn',lang!=='en');
   document.title=(lang==='bn'?'KK8 বাংলাদেশ — অফিসিয়াল লিংক ও রিয়েল সাইট চেক | kk8bdt.com':'Official KK8 Bangladesh — Real Link Check | kk8bdt.com');
   var metaDesc=document.querySelector('meta[name="description"]');if(metaDesc)metaDesc.setAttribute('content',lang==='en'?'The real KK8 Bangladesh link is kk8bdt.com. 12 official domains, fake-site checklist, 300% bonus, bKash/Nagad/Rocket payments and login guide.':'KK8 বাংলাদেশের আসল লিংক kk8bdt.com। 12টি অফিসিয়াল ডোমেইন, ভুয়া সাইট চেনার উপায়, 300% বোনাস, bKash/Nagad/Rocket পেমেন্ট ও লগইন গাইড — বাংলায়।');
-  document.getElementById('langBn').classList.toggle('on',lang==='bn');
+  syncRegionSheet(lang);
   document.querySelectorAll('.ft-lang-btn').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-ftlang')===lang);});
-  document.getElementById('langEn').classList.toggle('on',lang==='en');
   document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');el.textContent=(lang==='en'?(I18N_EN[k]||BN_STORE[k]):BN_STORE[k]);});
   document.querySelectorAll('[data-i18n-html]').forEach(function(el){var k=el.getAttribute('data-i18n-html');el.innerHTML=(lang==='en'?(I18N_EN[k]||BN_STORE['html:'+k]):BN_STORE['html:'+k]);});
   window.__applyImgs=function(){var mob=window.innerWidth<=640;document.querySelectorAll('img[data-bn]').forEach(function(el){var s=null;if(mob)s=(curLang==='en'?el.getAttribute('data-en-m'):el.getAttribute('data-bn-m'));if(!s)s=(curLang==='en'?el.getAttribute('data-en'):el.getAttribute('data-bn'));if(s&&el.getAttribute('src')!==s)el.setAttribute('src',s);});};window.__applyImgs();
@@ -979,9 +1025,14 @@ function setLang(lang){
   try{var sp=new URLSearchParams(location.search);if(lang==='en'){sp.set('lang','en');}else{sp.delete('lang');}var qs=sp.toString();history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash);}catch(e){}
   if(window.__ucRefresh)window.__ucRefresh();
 }
-document.getElementById('langBn').addEventListener('click',function(){setLang('bn');});
-document.getElementById('langEn').addEventListener('click',function(){setLang('en');});
-var ftPill=document.getElementById('ftLangPill');if(ftPill)ftPill.addEventListener('click',function(){setLang(curLang==='bn'?'en':'bn');});
+function syncRegionSheet(lang){document.querySelectorAll('.region-lang').forEach(function(b){var l=b.getAttribute('data-lang');b.classList.toggle('on',l===lang);});var n=document.getElementById('regionNote');if(n)n.hidden=true;}
+function openRegionSheet(){var sh=document.getElementById('regionSheet');if(!sh)return;syncRegionSheet(curLang);sh.hidden=false;}
+function closeRegionSheet(){var sh=document.getElementById('regionSheet');if(!sh)return;sh.hidden=true;}
+var regionBtn=document.getElementById('regionBtn');if(regionBtn)regionBtn.addEventListener('click',openRegionSheet);
+var ftPill=document.getElementById('ftLangPill');if(ftPill)ftPill.addEventListener('click',openRegionSheet);
+var regionOv=document.getElementById('regionOverlay');if(regionOv)regionOv.addEventListener('click',closeRegionSheet);
+document.querySelectorAll('.region-lang').forEach(function(b){b.addEventListener('click',function(){var l=b.getAttribute('data-lang');if(l==='en'||l==='bn'){setLang(l);closeRegionSheet();}else{var n=document.getElementById('regionNote');if(n)n.hidden=false;}});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeRegionSheet();});
 (function(){try{if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');}catch(e){}})();
 (function(){function swap(){var mob=window.innerWidth<=640,en=document.body.classList.contains('lang-en');document.querySelectorAll('img[data-bn]').forEach(function(el){var s=null;if(mob)s=(en?el.getAttribute('data-en-m'):el.getAttribute('data-bn-m'));if(!s)s=(en?el.getAttribute('data-en'):el.getAttribute('data-bn'));if(s&&el.getAttribute('src')!==s)el.setAttribute('src',s);});}var wasMob=window.innerWidth<=640;if(wasMob)swap();window.addEventListener('resize',function(){var m=window.innerWidth<=640;if(m!==wasMob){wasMob=m;swap();}});})();
 (function(){
