@@ -238,6 +238,8 @@ html{scroll-padding-top:120px}section[id],h2[id],h3[id]{scroll-margin-top:120px}
 <p>সর্বশেষ যাচাই: 9 December 2026</p>
 <!--kk8-related-start-->
 <nav class="kk8-related" aria-label="সম্পর্কিত KK8 গাইড"><h2>সম্পর্কিত গাইড ও ব্লগ</h2><ul>
+<li><a href="https://kk8bdzone.com/#urlcheck">আসল না ভুয়া — লিংক চেকার ও ভুয়া সাইটের তালিকা যাচাই করুন</a></li>
+
 <li><a href="https://kk8bdzone.com/">KK8 বাংলাদেশ — অফিসিয়াল লিংক ও রিয়েল সাইট চেক</a></li>
 <li><a href="https://kk8bdzone.com/kk8-login/">KK8 লগইন গাইড — আসল লগইন লিংক</a></li>
 <li><a href="https://kk8bdzone.com/kk8-register/">KK8 রেজিস্টার গাইড — অ্যাকাউন্ট খোলার ধাপ</a></li>
@@ -375,8 +377,11 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeRegionS
     var u=new URL(location.origin+location.pathname);
     u.searchParams.set('utm_source',source);
     u.searchParams.set('utm_medium','share');
-    u.searchParams.set('utm_campaign','kk8-10k');
-    u.searchParams.set('utm_content',pagePath.replace(/^\/|\/$/g,'')||'home');
+    var angles={'/':'fake-warning','/kk8-login/':'login-help','/kk8-register/':'register-help','/kk8-bkash-deposit-withdrawal/':'bkash-help','/kk8-bonus-188-300-percent/':'bonus-maths','/kk8-app-no-apk/':'app-noapk'};
+    var angle=angles[pagePath]||(pagePath.indexOf('bangladesh-vs-south-africa')>-1?'match-schedule':'fake-warning');
+    var d=new Date(),mmdd=('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2);
+    u.searchParams.set('utm_campaign',angle);
+    u.searchParams.set('utm_content','sharebar-'+mmdd);
     return u.toString();
   }
   document.querySelectorAll('[data-kk8-share]').forEach(function(el){
