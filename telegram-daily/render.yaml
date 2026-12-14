@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: kk8-telegram-daily
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: KK8_TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: KK8_TELEGRAM_CHAT_ID
+        sync: false
+      - key: SEND_SECRET
+        generateValue: true
