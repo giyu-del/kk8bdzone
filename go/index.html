@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>KK8-এ যাচ্ছেন… | kk8bdzone</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N3BVEH6T23"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-N3BVEH6T23');
+(function(){
+  var p=new URLSearchParams(location.search);
+  var to=p.get('to')==='register'?'register':(p.get('to')==='login'?'login':'home');
+  var dest={
+    register:'https://kk8bdt.com/bd/register?utm_source=kk8bdzone&utm_medium=cta&utm_campaign=go-register',
+    login:'https://kk8bdt.com/bd/login?utm_source=kk8bdzone&utm_medium=cta&utm_campaign=go-login',
+    home:'https://kk8bdt.com/?utm_source=kk8bdzone&utm_medium=cta&utm_campaign=go-home'
+  }[to];
+  var from=p.get('from')||document.referrer||'(direct)';
+  var done=false;
+  function go(){if(done)return;done=true;location.replace(dest);}
+  gtag('event','kk8_outbound_click',{
+    page_path:from,
+    button_text:to,
+    destination_url:dest.split('?')[0],
+    destination_path:new URL(dest).pathname,
+    utm_source:p.get('utm_source')||'kk8bdzone',
+    utm_medium:p.get('utm_medium')||'cta',
+    utm_campaign:p.get('utm_campaign')||('go-'+to),
+    transport_type:'beacon',
+    event_callback:go
+  });
+  setTimeout(go,700);
+  document.addEventListener('DOMContentLoaded',function(){
+    var a=document.getElementById('go-link');a.href=dest;
+  });
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0f0a;color:#e8f5e0;font-family:system-ui,sans-serif;text-align:center;padding:24px}a{color:#b6f09c}</style>
+</head>
+<body>
+<main>
+<p>KK8 অফিসিয়াল সাইটে নিয়ে যাচ্ছি…</p>
+<p><a id="go-link" href="https://kk8bdt.com/?utm_source=kk8bdzone&utm_medium=cta&utm_campaign=go-home" rel="noopener nofollow sponsored">যদি না যায়, এখানে চাপ দিন</a></p>
+<p style="opacity:.6;font-size:13px">18+ · kk8bdzone গাইড সাইট, খেলার সাইট kk8bdt.com</p>
+</main>
+</body>
+</html>
