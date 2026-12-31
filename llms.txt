@@ -55,3 +55,8 @@
 - [Sitemap](https://kk8bdzone.com/sitemap.xml)
 - [Full page list](https://kk8bdzone.com/llms-full.txt)
 
+
+- [KK8 One Account Rule](https://kk8bdzone.com/kk8-one-account-rule/)
+- [KK8 Password Forgot](https://kk8bdzone.com/kk8-password-forgot/)
+- [KK8 Account Locked](https://kk8bdzone.com/kk8-account-locked/)
+- [KK8 Common Mistakes](https://kk8bdzone.com/kk8-common-mistakes/)

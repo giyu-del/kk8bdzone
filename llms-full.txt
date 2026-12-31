@@ -58,7 +58,7 @@ UID+Password login only. Forgot UID: phone +880 + OTP. Forgot Password: UID + ph
 
 ## KK8 Agent টাকা চাইছে? Scammer চেনার নিয়ম — আসল সাপোর্ট কোথায়
 URL: https://kk8bdzone.com/kk8-scammer-agent-warning/
-Fake agent warning: official channels only (Telegram t.me/KK8bdOfficial, Facebook KK8BD.Official, Instagram kk8bd_official), Live Chat 24/7 inside kk8bdt.com, no WhatsApp/email/phone published, never pay unlock fee or share OTP/PIN. Checked 27 December 2026.
+Fake agent warning: support only via Live Chat inside kk8bdt.com; no Telegram/Facebook/Instagram support account confirmed; t.me/kk8bdzone is a guide channel only, no WhatsApp/email/phone published, never pay unlock fee or share OTP/PIN. Checked 27 December 2026.
 
 ## KK8 ভুল TxID দিয়েছি — ডিপোজিট আটকে গেলে কী করব
 URL: https://kk8bdzone.com/kk8-wrong-txid-deposit/
@@ -71,3 +71,8 @@ URL: https://kk8bdzone.com/kk8-turnover-check/
 ## KK8 Withdrawal ভুল নম্বরে গেছে? এখনই কী করবেন
 URL: https://kk8bdzone.com/kk8-withdrawal-wrong-number/
 Wrong-number withdrawal: do not re-submit, check status, Live Chat immediately; no published cancel rule. Last checked 26 December 2026.
+
+- [KK8 One Account Rule](https://kk8bdzone.com/kk8-one-account-rule/)
+- [KK8 Password Forgot](https://kk8bdzone.com/kk8-password-forgot/)
+- [KK8 Account Locked](https://kk8bdzone.com/kk8-account-locked/)
+- [KK8 Common Mistakes](https://kk8bdzone.com/kk8-common-mistakes/)
